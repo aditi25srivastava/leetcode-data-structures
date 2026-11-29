@@ -38,6 +38,7 @@ class Solution(object):
                 py = find_ult_par(y)
                 if px == pu and py == pv or px == pv and py == pu:
                     ok = False
+                    break
             if ok:
                 union(u,v)
             res.append(ok)
