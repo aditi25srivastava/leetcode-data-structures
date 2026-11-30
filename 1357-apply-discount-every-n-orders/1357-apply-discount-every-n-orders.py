@@ -23,7 +23,7 @@ class Cashier(object):
         """
         bills = 0
         for i in range(len(product)):
-            #self.product_price[product[i]] * amount[i]
+            self.product_price[product[i]] * amount[i]
             bills += self.product_price[product[i]] * amount[i]
 
         self.order_count += 1
