@@ -4,15 +4,10 @@ class Solution(object):
         :type grid: List[List[int]]
         :rtype: int
         """
-        
-class Solution(object):
-    def largestIsland(self, grid):
         n = len(grid)
         N = n * n
-
         p = [i for i in range(N)]
         size = [1] * N
-
         def find_ult_par(node):
             if node == p[node]:
                 return node
@@ -35,8 +30,6 @@ class Solution(object):
 
         dr = [-1, 1, 0, 0]
         dc = [0, 0, -1, 1]
-
-        # Step 1: Build existing islands
         for row in range(n):
             for col in range(n):
 
@@ -53,8 +46,6 @@ class Solution(object):
                         if grid[newr][newc] == 1:
                             adj_node = newr * n + newc
                             union(curr_node, adj_node)
-
-        # Step 2: Try converting each zero into one
         mx = 0
 
         for row in range(n):
@@ -83,4 +74,10 @@ class Solution(object):
 
                 mx = max(mx, total_len)
 
-        return mx
+        return mx                           
+                       
+
+
+        
+
+                    
