@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0721-accounts-merge](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0721-accounts-merge) |
 | [0752-open-the-lock](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0752-open-the-lock) |
 | [1202-smallest-string-with-swaps](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/1202-smallest-string-with-swaps) |
+| [1844-replace-all-digits-with-characters](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/2124-check-if-all-as-appears-before-all-bs) |
