@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0721-accounts-merge](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0721-accounts-merge) |
+| [0746-min-cost-climbing-stairs](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0746-min-cost-climbing-stairs) |
 | [0752-open-the-lock](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0752-open-the-lock) |
 | [0827-making-a-large-island](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0827-making-a-large-island) |
 | [1202-smallest-string-with-swaps](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/1202-smallest-string-with-swaps) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0746-min-cost-climbing-stairs) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
