@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0672-bulb-switcher-ii) |
 | [0721-accounts-merge](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0126-word-ladder-ii](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0126-word-ladder-ii) |
 | [0433-minimum-genetic-mutation](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0433-minimum-genetic-mutation) |
 | [0547-number-of-provinces](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0672-bulb-switcher-ii) |
 | [0721-accounts-merge](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0743-network-delay-time) |
 | [0752-open-the-lock](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0752-open-the-lock) |
@@ -232,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -476,4 +479,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
