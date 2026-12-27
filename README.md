@@ -169,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0213-house-robber-ii) |
@@ -231,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0009-palindrome-number) |
+| [0062-unique-paths](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0070-climbing-stairs) |
 | [0319-bulb-switcher](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -425,6 +427,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Combinatorics
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0062-unique-paths) |
 | [1201-ugly-number-iii](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/1201-ugly-number-iii) |
 ## Least Common Multiple
 |  |
