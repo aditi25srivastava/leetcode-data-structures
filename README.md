@@ -296,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1631-path-with-minimum-effort](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/1631-path-with-minimum-effort) |
@@ -513,4 +514,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/2301-match-substring-after-replacement) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/aditi25srivastava/leetcode-data-structures/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
