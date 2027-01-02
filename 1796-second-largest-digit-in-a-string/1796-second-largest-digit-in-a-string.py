@@ -1,0 +1,11 @@
+class Solution(object):
+    def secondHighest(self, s):
+        """
+        :type s: str
+        :rtype: int
+        """
+        digits = {c for c in s if c.isdigit()}
+        if len(digits) < 2:
+            return -1
+
+        return int(heapq.nlargest(2, digits)[1])
